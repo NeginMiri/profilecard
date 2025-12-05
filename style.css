@@ -1,0 +1,81 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: hsl(185, 75%, 39%);
+ 
+}
+.leftimg{
+    position: fixed;
+    top: -300px;
+    left: 0;
+}
+.rightimg{
+    position: fixed;
+    bottom: -300px;
+    right: 0;
+}
+.father{
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+.blueimg{
+border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+.divf{
+    background-color: #FFFFFF;
+    padding-top: 70px;
+border-bottom-right-radius: 10px;
+    border-bottom-left-radius: 10px;}
+    .imgvictor{
+      position: absolute;
+    top: 150px;
+    transform: translate(-50%, -50%);
+    border-radius: 50%;
+    border: 6px solid #FFFFFF;
+    }
+    .div1{
+        margin-bottom: 10px;
+    }
+    .h1-1{
+        font-weight: 700;
+        font-size: 20px;display: flex;
+        flex-direction: row;
+       margin-left: 110px;
+    }
+    .p1-1
+    {
+        color: hsl(0, 0%, 59%);
+        font-size: 20px;
+        font-weight: 100;
+        
+       
+    }
+    .p2-1{
+        font-size: 16px;
+        color: hsl(0, 0%, 59%);
+        margin-bottom: 10px;
+    }
+    .dv2{
+        border-top: 1px solid hsla(0, 0%, 59%, 30%);
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+        padding: 20px;
+    }
+     h2 {
+        font-weight: 700;
+            font-size: 18px;
+    }
+    p {
+        font-size: 1.2rem;
+        color: hsl(0, 0%, 59%);
+        font-family: 'Kumbh Sans', sans-serif;
+        font-size:13px;
+    }
